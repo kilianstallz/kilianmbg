@@ -7,8 +7,8 @@
         "@astrojs/sitemap": "3.7.1",
         "@astrojs/solid-js": "^6.0.1",
         "@astrojs/tailwind": "^6.0.2",
-        "@fontsource/eb-garamond": "^5.2.7",
-        "@fontsource/ibm-plex-sans": "^5.2.8",
+        "@fontsource/eb-garamond": "^6.0.0",
+        "@fontsource/ibm-plex-sans": "^6.0.0",
         "@tailwindcss/typography": "^0.5.19",
         "@tailwindcss/vite": "^4.1.17",
         "astro": "^6.0.8",
@@ -131,9 +131,9 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.27.4", "", { "os": "win32", "cpu": "x64" }, "sha512-+knoa0BDoeXgkNvvV1vvbZX4+hizelrkwmGJBdT17t8FNPwG2lKemmuMZlmaNQ3ws3DKKCxpb4zRZEIp3UxFCg=="],
 
-    "@fontsource/eb-garamond": ["@fontsource/eb-garamond@5.2.7", "", {}, "sha512-V42tTlHDbnDo0+lENnXKWMx63Llq6Gfl2l7ozkoeRQN60S0jm6hEgCLlOT/5YyKAN9QZ0e2ofpy0rGKlz9jBrw=="],
+    "@fontsource/eb-garamond": ["@fontsource/eb-garamond@6.0.0", "", {}, "sha512-H5aB2pt1TuupAQotKLuI36h2CrlkMW+YDSo7phIWyaVh8ZGwQuxVy6dINbTBdMy3rJAWoyESI/sNobNZ2a996Q=="],
 
-    "@fontsource/ibm-plex-sans": ["@fontsource/ibm-plex-sans@5.2.8", "", {}, "sha512-eztSXjDhPhcpxNIiGTgMebdLP9qS4rWkysuE1V7c+DjOR0qiezaiDaTwQE7bTnG5HxAY/8M43XKDvs3cYq6ZYQ=="],
+    "@fontsource/ibm-plex-sans": ["@fontsource/ibm-plex-sans@6.0.0", "", {}, "sha512-L8r1xxGj/CtzvHP8wpyJlubDdzG34PE1cK9gjxedSpHmm1GEqUduYEDMSNCjClqUNqIq3sZil40djT9ZItIB3w=="],
 
     "@img/colour": ["@img/colour@1.0.0", "", {}, "sha512-A5P/LfWGFSl6nsckYtjw9da+19jB8hkJ6ACTGcDfEJ0aE+l2n2El7dsVM7UVHZQ9s2lmYMWlrS21YLy2IR1LUw=="],
 
